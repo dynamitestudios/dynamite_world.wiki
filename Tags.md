@@ -6,3 +6,5 @@ $ | Donated to the server.
 ❤ | Active subscription to any Prestige package.
 #founder | Joined in the first 6 months.
 #beta | Participating in the beta program.
+--- | ---
+foo | bar
