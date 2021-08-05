@@ -1,4 +1,4 @@
-First Header | Second Header
+Tag | How to Earn
 ------------ | -------------
 ❤ | Classic prestige or higher.
 #patron | Donated to the server.
