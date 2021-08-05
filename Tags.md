@@ -6,5 +6,5 @@ $ | Donated to the server.
 ❤ | Active subscription to any Prestige package.
 #founder | Joined in the first 6 months.
 #beta | Participating in the beta program.
---- | ---
-foo | bar
+#????? | Has earned an undisclosed tag.
+????? | --- Undisclosed tag (there are currently 3) ---
